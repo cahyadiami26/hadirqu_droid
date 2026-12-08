@@ -1,0 +1,6 @@
+{
+  "name": "HadirQu",
+  "description": "Aplikasi Android untuk sistem presensi RFID HadirQu dengan konfigurasi alamat server fleksibel, dashboard analitik, manajemen group, admin, anggota, terminal, rekap kehadiran, riwayat kartu, log aktivitas, pengaturan WhatsApp, dan simulasi tap presensi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
